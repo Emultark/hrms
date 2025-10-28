@@ -242,3 +242,16 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+scheduler_events = {
+    "cron": {
+        "* * * * *": [
+            "biometric.sync_attendance.fetch_and_sync_checkins"
+        ]
+    }
+}
+
+# scheduler_events = {
+#     "hourly": [
+#         "biometric.sync_attendance.fetch_and_sync_checkins"
+#     ]
+# }
